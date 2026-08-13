@@ -1,0 +1,16 @@
+# Environment / Credentials
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Pytest
+.pytest_cache/
+
+# Virtual Environment
+venv/
+.venv/
+
+# IDE / OS
+.DS_Store
