@@ -1,0 +1,156 @@
+table: TB_M_Vendor
+schema: dbo
+
+expected_fields:
+  - name: VendorCode
+    type: varchar
+    max_length: 20
+    nullable: false
+
+  - name: VendorNoNZZ
+    type: varchar
+    max_length: 20
+    nullable: true
+
+  - name: VendorGroup
+    type: varchar
+    max_length: 10
+    nullable: true
+
+  - name: VendorGroupName
+    type: nvarchar
+    max_length: 100
+    nullable: true
+
+  - name: VendorCreateDate
+    type: datetime
+    max_length: null
+    nullable: true
+
+  - name: TitleNameEn
+    type: varchar
+    max_length: 50
+    nullable: true
+
+  - name: TitleNameTh
+    type: nvarchar
+    max_length: 50
+    nullable: true
+
+  - name: NameTh
+    type: nvarchar
+    max_length: 255
+    nullable: true
+
+  - name: NameEn
+    type: nvarchar
+    max_length: 255
+    nullable: true
+
+  - name: TradingPartnerECC
+    type: varchar
+    max_length: 20
+    nullable: true
+
+  - name: TradingPartnerHANA
+    type: varchar
+    max_length: 20
+    nullable: true
+
+  - name: TradingPartnerNameTh
+    type: nvarchar
+    max_length: 255
+    nullable: true
+
+  - name: TradingPartnerNameEn
+    type: nvarchar
+    max_length: 255
+    nullable: true
+
+  - name: IndustrySystem
+    type: varchar
+    max_length: 50
+    nullable: true
+
+  - name: Category
+    type: varchar
+    max_length: 50
+    nullable: true
+
+  - name: TaxID1
+    type: varchar
+    max_length: 20
+    nullable: true
+
+  - name: TaxID2
+    type: varchar
+    max_length: 20
+    nullable: true
+
+  - name: BranchCode
+    type: varchar
+    max_length: 10
+    nullable: true
+
+  - name: BranchNameTh
+    type: nvarchar
+    max_length: 255
+    nullable: true
+
+  - name: BranchNameEn
+    type: nvarchar
+    max_length: 255
+    nullable: true
+
+  - name: CentralPostingBlock
+    type: varchar
+    max_length: 1
+    nullable: true
+
+  - name: PurchasingBlock
+    type: varchar
+    max_length: 1
+    nullable: true
+
+  - name: ReasonBlock
+    type: varchar
+    max_length: 100
+    nullable: true
+
+  - name: DelBlock
+    type: varchar
+    max_length: 1
+    nullable: true
+
+  - name: InstructionKey
+    type: varchar
+    max_length: 10
+    nullable: true
+
+  - name: AlternativePayee
+    type: varchar
+    max_length: 20
+    nullable: true
+
+  - name: CentralDeletionFlag
+    type: varchar
+    max_length: 1
+    nullable: true
+
+  - name: DataLine
+    type: nvarchar
+    max_length: 500
+    nullable: true
+
+  - name: Comment
+    type: nvarchar
+    max_length: 500
+    nullable: true
+
+  - name: SapClient
+    type: varchar
+    max_length: 3
+    nullable: false
+
+unique_key:
+  - VendorCode
